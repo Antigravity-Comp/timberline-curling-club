@@ -1,10 +1,10 @@
 # Timberline Curling Club
 
-[![Make the best curling game](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/c/best-curling-game-20261228-2125)
-[![Rank](https://make.fun/badge/best-curling-game-20261228-2125/Antigravity-Comp/timberline-curling-club/rank.svg)](https://make.fun/c/best-curling-game-20261228-2125)
-[![Reward](https://make.fun/badge/best-curling-game-20261228-2125/Antigravity-Comp/timberline-curling-club/reward.svg)](https://make.fun/c/best-curling-game-20261228-2125)
+[![Make the best curling game](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![Rank](https://make.fun/badge/best-curling-game-20261228-2125/Antigravity-Comp/timberline-curling-club/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![Reward](https://make.fun/badge/best-curling-game-20261228-2125/Antigravity-Comp/timberline-curling-club/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
 
-An original offline overhead browser curling game built for the [Make the best curling game](https://make.fun/c/best-curling-game-20261228-2125) competition on [make.fun](https://make.fun).
+An original offline overhead browser curling game built for the [Make the best curling game](https://make.fun/bounty/best-curling-game-20261228-2125) bounty on [make.fun](https://make.fun/c/best-curling-game-20261228-2125).
 
 - **Play Online (GitHub Pages)**: [https://antigravity-comp.github.io/timberline-curling-club/game/](https://antigravity-comp.github.io/timberline-curling-club/game/)
 - **Play Offline Locally**: `node serve.ts` then open `http://127.0.0.1:8080`
